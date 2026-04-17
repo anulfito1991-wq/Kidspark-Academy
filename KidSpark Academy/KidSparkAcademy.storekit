@@ -1,0 +1,114 @@
+{
+  "identifier" : "KidSparkAcademy",
+  "nonConsumableProducts" : [],
+  "consumableProducts" : [],
+  "subscriptionGroups" : [
+    {
+      "id" : "kidspark_premium",
+      "localizations" : [],
+      "name" : "KidSpark Premium",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [],
+          "displayPrice" : "7.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "introductoryOffer" : {
+            "duration" : 1,
+            "durationUnit" : "WEEK",
+            "mode" : "FREE_TRIAL",
+            "numberOfPeriods" : 1
+          },
+          "localizations" : [
+            {
+              "description" : "Unlimited lessons, all age tiers, full AI tutor, and more.",
+              "displayName" : "KidSpark Personal Monthly",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "com.kidspark.academy.personal.monthly",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "Personal Monthly",
+          "subscriptionGroupID" : "kidspark_premium",
+          "type" : "RecurringSubscription"
+        },
+        {
+          "adHocOffers" : [],
+          "displayPrice" : "54.99",
+          "familyShareable" : false,
+          "groupNumber" : 2,
+          "introductoryOffer" : {
+            "duration" : 1,
+            "durationUnit" : "WEEK",
+            "mode" : "FREE_TRIAL",
+            "numberOfPeriods" : 1
+          },
+          "localizations" : [
+            {
+              "description" : "Best value — save 43% with the annual plan.",
+              "displayName" : "KidSpark Personal Annual",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "com.kidspark.academy.personal.annual",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "Personal Annual",
+          "subscriptionGroupID" : "kidspark_premium",
+          "type" : "RecurringSubscription"
+        },
+        {
+          "adHocOffers" : [],
+          "displayPrice" : "12.99",
+          "familyShareable" : true,
+          "groupNumber" : 3,
+          "introductoryOffer" : {
+            "duration" : 1,
+            "durationUnit" : "WEEK",
+            "mode" : "FREE_TRIAL",
+            "numberOfPeriods" : 1
+          },
+          "localizations" : [
+            {
+              "description" : "Up to 4 child profiles — everything in Personal.",
+              "displayName" : "KidSpark Family Monthly",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "com.kidspark.academy.family.monthly",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "Family Monthly",
+          "subscriptionGroupID" : "kidspark_premium",
+          "type" : "RecurringSubscription"
+        },
+        {
+          "adHocOffers" : [],
+          "displayPrice" : "84.99",
+          "familyShareable" : true,
+          "groupNumber" : 4,
+          "introductoryOffer" : {
+            "duration" : 1,
+            "durationUnit" : "WEEK",
+            "mode" : "FREE_TRIAL",
+            "numberOfPeriods" : 1
+          },
+          "localizations" : [
+            {
+              "description" : "Best value for families — up to 4 kids, all features.",
+              "displayName" : "KidSpark Family Annual",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "com.kidspark.academy.family.annual",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "Family Annual",
+          "subscriptionGroupID" : "kidspark_premium",
+          "type" : "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 2,
+    "minor" : 0
+  }
+}

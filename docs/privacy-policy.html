@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="KidSpark Academy Privacy Policy — COPPA, GDPR, CCPA compliant. No data collection. Everything stays on your device." />
+  <title>Privacy Policy — KidSpark Academy</title>
+  <style>
+    :root {
+      --brand:   #7c3aed;
+      --brand2:  #f59e0b;
+      --green:   #10b981;
+      --bg:      #f8f7ff;
+      --card:    #ffffff;
+      --text:    #1e1b4b;
+      --muted:   #6b7280;
+      --border:  #e5e7eb;
+      --radius:  14px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      font-size: 16px;
+    }
+
+    /* ── Header ── */
+    header {
+      background: linear-gradient(135deg, var(--brand) 0%, #4f46e5 100%);
+      color: #fff;
+      padding: 64px 24px 48px;
+      text-align: center;
+    }
+    header .logo { font-size: 48px; margin-bottom: 12px; }
+    header h1 { font-size: clamp(28px, 5vw, 40px); font-weight: 800; margin-bottom: 8px; }
+    header p  { font-size: 17px; opacity: .85; max-width: 560px; margin: 0 auto; }
+    header .badge {
+      display: inline-block;
+      margin-top: 20px;
+      background: rgba(255,255,255,.18);
+      border: 1px solid rgba(255,255,255,.35);
+      border-radius: 999px;
+      padding: 6px 18px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    /* ── Layout ── */
+    main  { max-width: 860px; margin: 0 auto; padding: 48px 24px 80px; }
+    .meta { font-size: 13px; color: var(--muted); margin-bottom: 40px; }
+
+    /* ── No-Data Banner ── */
+    .no-data-banner {
+      background: linear-gradient(135deg, #ecfdf5 0%, #d1fae5 100%);
+      border: 2px solid var(--green);
+      border-radius: var(--radius);
+      padding: 28px 32px;
+      margin-bottom: 48px;
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+    }
+    .no-data-banner .icon { font-size: 36px; flex-shrink: 0; }
+    .no-data-banner h2 { color: #065f46; font-size: 20px; margin-bottom: 6px; }
+    .no-data-banner p  { color: #047857; font-size: 15px; }
+
+    /* ── Pill grid ── */
+    .pill-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 14px;
+      margin: 32px 0;
+    }
+    .pill {
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .pill .pill-icon { font-size: 26px; flex-shrink: 0; }
+    .pill h3 { font-size: 14px; font-weight: 700; margin-bottom: 2px; }
+    .pill p  { font-size: 12px; color: var(--muted); }
+
+    /* ── Sections ── */
+    section { margin-bottom: 52px; }
+    section h2 {
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--brand);
+      padding-bottom: 10px;
+      border-bottom: 2px solid var(--border);
+      margin-bottom: 20px;
+    }
+    section h3 {
+      font-size: 16px;
+      font-weight: 700;
+      margin: 24px 0 8px;
+    }
+    p   { margin-bottom: 14px; color: #374151; }
+    ul  { padding-left: 22px; margin-bottom: 14px; }
+    li  { margin-bottom: 7px; color: #374151; }
+    a   { color: var(--brand); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* ── Highlight box ── */
+    .highlight {
+      background: #faf5ff;
+      border-left: 4px solid var(--brand);
+      border-radius: 0 var(--radius) var(--radius) 0;
+      padding: 16px 20px;
+      margin: 20px 0;
+    }
+    .highlight p { margin: 0; color: #4c1d95; font-size: 15px; }
+
+    /* ── Compliance badges ── */
+    .compliance {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 20px 0;
+    }
+    .compliance span {
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: 999px;
+      padding: 5px 14px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    /* ── Table ── */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      margin: 16px 0 24px;
+    }
+    th {
+      background: var(--brand);
+      color: #fff;
+      text-align: left;
+      padding: 10px 14px;
+      font-weight: 600;
+    }
+    td {
+      padding: 10px 14px;
+      border-bottom: 1px solid var(--border);
+      color: #374151;
+    }
+    tr:last-child td { border-bottom: none; }
+    tr:nth-child(even) td { background: #fafafa; }
+
+    /* ── Contact card ── */
+    .contact-card {
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px 32px;
+      margin-top: 16px;
+    }
+    .contact-card h3 { margin-top: 0; }
+
+    /* ── Footer ── */
+    footer {
+      background: #1e1b4b;
+      color: rgba(255,255,255,.6);
+      text-align: center;
+      padding: 32px 24px;
+      font-size: 13px;
+    }
+    footer a { color: rgba(255,255,255,.8); }
+
+    @media (max-width: 600px) {
+      .no-data-banner { flex-direction: column; gap: 12px; }
+      .pill-grid { grid-template-columns: 1fr 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════════ HEADER -->
+<header>
+  <div class="logo">⭐</div>
+  <h1>KidSpark Academy</h1>
+  <p>Privacy Policy for Children's Educational Application</p>
+  <span class="badge">📱 iOS App · Ages 4–13</span>
+</header>
+
+<!-- ═══════════════════════════════════════════════════════ MAIN -->
+<main>
+  <p class="meta">
+    <strong>Effective Date:</strong> January 1, 2025 &nbsp;|&nbsp;
+    <strong>Last Updated:</strong> January 1, 2025 &nbsp;|&nbsp;
+    <strong>Version:</strong> 1.0
+  </p>
+
+  <!-- No-Data Banner -->
+  <div class="no-data-banner">
+    <div class="icon">🔒</div>
+    <div>
+      <h2>The Short Version: We Collect No Personal Data</h2>
+      <p>
+        KidSpark Academy is a fully offline, on-device application.
+        We do not collect, transmit, store remotely, or share any personal information
+        about your child or you. All learning progress, profiles, and settings are saved
+        exclusively on your device and never leave it.
+      </p>
+    </div>
+  </div>
+
+  <!-- Compliance -->
+  <div class="compliance">
+    <span>✅ COPPA Compliant</span>
+    <span>✅ GDPR / GDPR-K Compliant</span>
+    <span>✅ CCPA Compliant</span>
+    <span>✅ Apple App Store Guidelines</span>
+    <span>✅ KOSA Aligned</span>
+    <span>✅ Zero Ads</span>
+    <span>✅ Zero Third-Party SDKs</span>
+  </div>
+
+  <!-- At-a-Glance Pills -->
+  <div class="pill-grid">
+    <div class="pill">
+      <span class="pill-icon">📵</span>
+      <div><h3>No Internet Required</h3><p>100% offline. No network calls ever made.</p></div>
+    </div>
+    <div class="pill">
+      <span class="pill-icon">👁️‍🗨️</span>
+      <div><h3>No Tracking</h3><p>No analytics, no crash reporting, no behavioural profiling.</p></div>
+    </div>
+    <div class="pill">
+      <span class="pill-icon">📢</span>
+      <div><h3>No Advertising</h3><p>No ads of any kind. No ad networks or targeting.</p></div>
+    </div>
+    <div class="pill">
+      <span class="pill-icon">🤝</span>
+      <div><h3>No Third Parties</h3><p>No SDKs, no analytics tools, no data brokers.</p></div>
+    </div>
+    <div class="pill">
+      <span class="pill-icon">📱</span>
+      <div><h3>On-Device Only</h3><p>All data stored in iOS UserDefaults on your device.</p></div>
+    </div>
+    <div class="pill">
+      <span class="pill-icon">🗑️</span>
+      <div><h3>Delete Anytime</h3><p>Delete all data instantly from the Parent Dashboard.</p></div>
+    </div>
+  </div>
+
+  <!-- ─── 1. Introduction ─── -->
+  <section id="introduction">
+    <h2>1. Introduction and Scope</h2>
+    <p>
+      This Privacy Policy ("Policy") describes the information practices of KidSpark Academy
+      ("the App," "we," "our," or "us") — an iOS educational application designed for children
+      aged 4 to 13. This Policy applies to all users of the App, including children and their
+      parents or legal guardians.
+    </p>
+    <p>
+      We take children's privacy with the utmost seriousness. KidSpark Academy was designed from
+      the ground up as a closed, offline learning environment. The App makes no network requests,
+      connects to no servers, and transmits no information of any kind beyond your device.
+    </p>
+    <div class="highlight">
+      <p>
+        <strong>By using KidSpark Academy, parents/guardians acknowledge this Policy and
+        consent to its terms on behalf of their child.</strong> A parental consent screen is
+        presented during the initial onboarding flow before a child profile is created.
+      </p>
+    </div>
+  </section>
+
+  <!-- ─── 2. Who We Are ─── -->
+  <section id="who-we-are">
+    <h2>2. Who We Are</h2>
+    <p>
+      KidSpark Academy is an independent iOS application. We are the data controller responsible
+      for the App. Contact details are provided in Section 13 of this Policy.
+    </p>
+  </section>
+
+  <!-- ─── 3. What We Collect ─── -->
+  <section id="data-collected">
+    <h2>3. What Information We Collect</h2>
+
+    <h3>3.1 Information We Do NOT Collect</h3>
+    <p>We expressly do <strong>not</strong> collect any of the following:</p>
+    <ul>
+      <li>Full name, email address, phone number, or any contact information</li>
+      <li>Location data (GPS, IP address, or approximate location)</li>
+      <li>Device identifiers (IDFA, IDFV, hardware identifiers)</li>
+      <li>Photographs, camera access, or images of any kind</li>
+      <li>Microphone recordings or audio files</li>
+      <li>Health or biometric data</li>
+      <li>Financial information, payment card data, or purchase history</li>
+      <li>Browsing history, search queries, or cross-app activity</li>
+      <li>Social media identifiers or connections</li>
+      <li>Communications or messages</li>
+      <li>Crash logs, performance analytics, or diagnostic data sent to us</li>
+    </ul>
+
+    <h3>3.2 Information Stored Locally On Your Device</h3>
+    <p>
+      The App stores the following information <strong>only on your device</strong> using iOS
+      UserDefaults and never transmits it anywhere:
+    </p>
+    <table>
+      <thead>
+        <tr><th>Data Element</th><th>Purpose</th><th>Storage Location</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Child's first name (nickname)</td><td>Personalised greeting in the app</td><td>iOS UserDefaults (on-device)</td></tr>
+        <tr><td>Child's age</td><td>Select age-appropriate content</td><td>iOS UserDefaults (on-device)</td></tr>
+        <tr><td>Learning progress &amp; XP</td><td>Track lessons completed and rewards</td><td>iOS UserDefaults (on-device)</td></tr>
+        <tr><td>Streak and session data</td><td>Display daily learning streaks</td><td>iOS UserDefaults (on-device)</td></tr>
+        <tr><td>Subscription status</td><td>Determine feature access</td><td>iOS UserDefaults (on-device)</td></tr>
+        <tr><td>Parental consent timestamp</td><td>Record that consent was given</td><td>iOS UserDefaults (on-device)</td></tr>
+        <tr><td>Lesson history (last 60 sessions)</td><td>Parent progress reports</td><td>iOS UserDefaults (on-device)</td></tr>
+      </tbody>
+    </table>
+    <p>
+      <strong>None of this data ever leaves your device.</strong> It is not backed up to our
+      servers because we have no servers. It may be included in iOS system backups (iCloud or
+      iTunes/Finder) that you control through your device settings.
+    </p>
+
+    <h3>3.3 Text-to-Speech (Audio)</h3>
+    <p>
+      The App uses Apple's on-device <strong>AVSpeechSynthesizer</strong> framework to read
+      lesson questions aloud for younger learners. This processing occurs entirely on your device.
+      No audio is recorded, stored, or transmitted.
+    </p>
+
+    <h3>3.4 In-App Purchases</h3>
+    <p>
+      Premium subscriptions are processed through Apple's <strong>App Store / StoreKit</strong>
+      framework. All payment processing is handled entirely by Apple. We receive only a
+      subscription receipt token to verify entitlement; we receive no payment card details,
+      billing addresses, or Apple ID information.
+    </p>
+  </section>
+
+  <!-- ─── 4. COPPA ─── -->
+  <section id="coppa">
+    <h2>4. Children's Privacy — COPPA Compliance</h2>
+    <p>
+      The App is directed to children under 13 and we comply fully with the
+      <strong>Children's Online Privacy Protection Act (COPPA)</strong> (15 U.S.C. §§ 6501–6506)
+      and the FTC's COPPA Rule (16 C.F.R. Part 312), including amendments effective
+      April 22, 2024.
+    </p>
+
+    <h3>4.1 No Personal Information Collected From Children</h3>
+    <p>
+      We do not collect personal information from children as defined under COPPA. The child's
+      first name entered during onboarding is a <strong>nickname stored only on the device</strong>
+      and never transmitted to us or any third party. We have no knowledge of or access to this name.
+    </p>
+
+    <h3>4.2 Verifiable Parental Consent</h3>
+    <p>
+      Before any child profile is created, a parent or guardian must:
+    </p>
+    <ul>
+      <li>Review our privacy practices on the parental consent screen</li>
+      <li>Actively toggle "I am a parent or guardian and I agree"</li>
+      <li>Tap "I Agree" to proceed</li>
+    </ul>
+    <p>
+      Access to parent-only settings (Parent Dashboard) is protected by a parental gate —
+      a simple arithmetic challenge designed to prevent children from accessing or changing
+      parental settings without adult involvement.
+    </p>
+
+    <h3>4.3 Parental Rights Under COPPA</h3>
+    <p>
+      Parents and guardians have the right at any time to:
+    </p>
+    <ul>
+      <li><strong>Review</strong> all data stored for their child (visible in the Parent Dashboard)</li>
+      <li><strong>Delete</strong> all data for a child profile via Parent Dashboard → Settings → "Delete child's data"</li>
+      <li><strong>Refuse further collection</strong> by deleting the profile or uninstalling the app</li>
+    </ul>
+    <p>
+      Because we store no data remotely, there is no need to submit a request to us —
+      all deletion happens instantly on your device.
+    </p>
+
+    <h3>4.4 No Third-Party Data Sharing With Children's Data</h3>
+    <p>
+      We do not share, sell, rent, or disclose children's personal information to any third party.
+      There are no advertising networks, analytics services, or data brokers integrated into the App.
+    </p>
+  </section>
+
+  <!-- ─── 5. GDPR / GDPR-K ─── -->
+  <section id="gdpr">
+    <h2>5. European Privacy Rights — GDPR &amp; GDPR-K</h2>
+    <p>
+      If you are located in the European Economic Area (EEA), United Kingdom, or Switzerland,
+      the <strong>General Data Protection Regulation (GDPR)</strong> and applicable
+      children's data protection laws ("GDPR-K") apply.
+    </p>
+
+    <h3>5.1 Lawful Basis for Processing</h3>
+    <p>
+      The limited local data described in Section 3.2 is processed on the basis of:
+    </p>
+    <ul>
+      <li><strong>Consent</strong> — parental consent obtained during onboarding (Article 6(1)(a) and Article 8 GDPR)</li>
+      <li><strong>Contract performance</strong> — data necessary to deliver the app's functionality (Article 6(1)(b) GDPR)</li>
+    </ul>
+
+    <h3>5.2 Data Minimisation</h3>
+    <p>
+      We collect the absolute minimum data required to run the app. The child's first name is
+      optional in practice (a nickname such as "Champion" can be used). Age is required only
+      to select appropriate curriculum content.
+    </p>
+
+    <h3>5.3 Your Rights Under GDPR</h3>
+    <p>EU/UK residents have the following rights, which you can exercise directly in the App:</p>
+    <ul>
+      <li><strong>Right of access</strong> — all data is visible in the Parent Dashboard</li>
+      <li><strong>Right to rectification</strong> — edit child's name/age in Parent Dashboard → Settings → Profiles</li>
+      <li><strong>Right to erasure</strong> — delete profile in Parent Dashboard → Settings → "Delete child's data"</li>
+      <li><strong>Right to data portability</strong> — not applicable (data is not transmitted to us)</li>
+      <li><strong>Right to object</strong> — uninstall the App at any time</li>
+      <li><strong>Right to withdraw consent</strong> — delete the profile or uninstall the App</li>
+    </ul>
+    <p>
+      To exercise any right that cannot be fulfilled within the App, contact us at the address
+      in Section 13. We will respond within 30 days.
+    </p>
+
+    <h3>5.4 Data Transfers</h3>
+    <p>
+      No personal data is transferred outside your device. No international data transfers
+      under Chapter V GDPR occur.
+    </p>
+
+    <h3>5.5 Data Retention</h3>
+    <p>
+      Data persists on your device until you delete the child's profile or uninstall the App.
+      We retain no data on our end because we receive none.
+    </p>
+  </section>
+
+  <!-- ─── 6. CCPA ─── -->
+  <section id="ccpa">
+    <h2>6. California Privacy Rights — CCPA / CPRA</h2>
+    <p>
+      If you are a California resident, the <strong>California Consumer Privacy Act (CCPA)</strong>
+      as amended by the <strong>California Privacy Rights Act (CPRA)</strong> may apply.
+    </p>
+    <ul>
+      <li>We do <strong>not sell</strong> personal information — ever.</li>
+      <li>We do <strong>not share</strong> personal information for cross-context behavioural advertising.</li>
+      <li>We do <strong>not use</strong> sensitive personal information beyond what is necessary to provide the App's core functionality.</li>
+    </ul>
+    <p>
+      California residents have the right to know, delete, correct, and opt out of sale/sharing.
+      Because we collect no data beyond your device, most CCPA rights are exercised directly
+      within the App. For any additional requests, contact us at the address in Section 13.
+    </p>
+  </section>
+
+  <!-- ─── 7. Apple App Store ─── -->
+  <section id="apple">
+    <h2>7. Apple App Store &amp; Platform-Specific Disclosures</h2>
+
+    <h3>7.1 App Store Privacy Nutrition Label</h3>
+    <p>
+      In Apple's App Store privacy nutrition label, KidSpark Academy discloses:
+    </p>
+    <table>
+      <thead>
+        <tr><th>Category</th><th>Collected?</th><th>Linked to Identity?</th><th>Used for Tracking?</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Contact Info</td><td>No</td><td>N/A</td><td>No</td></tr>
+        <tr><td>Health &amp; Fitness</td><td>No</td><td>N/A</td><td>No</td></tr>
+        <tr><td>Financial Info</td><td>No</td><td>N/A</td><td>No</td></tr>
+        <tr><td>Location</td><td>No</td><td>N/A</td><td>No</td></tr>
+        <tr><td>Sensitive Info</td><td>No</td><td>N/A</td><td>No</td></tr>
+        <tr><td>Contacts</td><td>No</td><td>N/A</td><td>No</td></tr>
+        <tr><td>User Content</td><td>No</td><td>N/A</td><td>No</td></tr>
+        <tr><td>Browsing History</td><td>No</td><td>N/A</td><td>No</td></tr>
+        <tr><td>Search History</td><td>No</td><td>N/A</td><td>No</td></tr>
+        <tr><td>Identifiers</td><td>No</td><td>N/A</td><td>No</td></tr>
+        <tr><td>Purchases</td><td>StoreKit receipt only</td><td>No</td><td>No</td></tr>
+        <tr><td>Usage Data</td><td>No</td><td>N/A</td><td>No</td></tr>
+        <tr><td>Diagnostics</td><td>No</td><td>N/A</td><td>No</td></tr>
+        <tr><td>Other Data</td><td>No</td><td>N/A</td><td>No</td></tr>
+      </tbody>
+    </table>
+    <p>
+      The <strong>App Tracking Transparency (ATT)</strong> framework is not used. The App
+      does not request tracking permissions and does not track users across apps or websites.
+    </p>
+
+    <h3>7.2 Kids Category Requirements</h3>
+    <p>
+      KidSpark Academy is submitted under Apple's Kids Category and complies with all
+      associated requirements:
+    </p>
+    <ul>
+      <li>No advertising networks, data analytics, or third-party tracking</li>
+      <li>No links outside the app that are not behind a parental gate</li>
+      <li>No social networking features accessible to children without parental approval</li>
+      <li>No in-app purchase flow accessible without a parental gate confirmation</li>
+      <li>Parental consent screen presented before child profile creation</li>
+    </ul>
+
+    <h3>7.3 Sign in with Apple</h3>
+    <p>The App does not use Sign in with Apple or any other authentication service.</p>
+
+    <h3>7.4 iCloud</h3>
+    <p>
+      The App does not use iCloud storage, CloudKit, or any Apple cloud service.
+      Data is stored in iOS UserDefaults only.
+    </p>
+  </section>
+
+  <!-- ─── 8. Permissions ─── -->
+  <section id="permissions">
+    <h2>8. Device Permissions</h2>
+    <table>
+      <thead>
+        <tr><th>Permission</th><th>Requested?</th><th>Purpose</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Microphone</td><td>No</td><td>Not used</td></tr>
+        <tr><td>Camera</td><td>No</td><td>Not used</td></tr>
+        <tr><td>Location</td><td>No</td><td>Not used</td></tr>
+        <tr><td>Contacts</td><td>No</td><td>Not used</td></tr>
+        <tr><td>Photos</td><td>No</td><td>Not used</td></tr>
+        <tr><td>Notifications</td><td>Optional</td><td>Optional daily learning reminder (parent-controlled; does not target children)</td></tr>
+        <tr><td>Internet / Network</td><td>No</td><td>The App makes no network requests</td></tr>
+      </tbody>
+    </table>
+    <p>
+      The optional notification permission is requested only in the Parent Dashboard, gated
+      behind a parental gate. Notifications contain no personal data and do not target children.
+    </p>
+  </section>
+
+  <!-- ─── 9. Security ─── -->
+  <section id="security">
+    <h2>9. Data Security</h2>
+    <p>
+      Because all data is stored locally on your device, the security of that data depends
+      on the security of your device (e.g., device passcode, Face ID / Touch ID, device encryption).
+      We recommend:
+    </p>
+    <ul>
+      <li>Using a strong device passcode</li>
+      <li>Enabling device encryption (enabled by default on modern iPhones and iPads)</li>
+      <li>Keeping iOS updated to the latest version</li>
+    </ul>
+    <p>
+      We transmit no data to any server; therefore, there are no server-side security risks
+      associated with KidSpark Academy.
+    </p>
+  </section>
+
+  <!-- ─── 10. Third Parties ─── -->
+  <section id="third-parties">
+    <h2>10. Third-Party Services</h2>
+    <p>
+      KidSpark Academy integrates <strong>no third-party SDKs, frameworks, or services</strong>
+      that collect, receive, or process personal data. Specifically:
+    </p>
+    <ul>
+      <li>No advertising networks (e.g., Google AdMob, Meta Audience Network)</li>
+      <li>No analytics tools (e.g., Firebase Analytics, Mixpanel, Amplitude)</li>
+      <li>No crash reporting tools (e.g., Crashlytics, Sentry)</li>
+      <li>No social login (e.g., Facebook Login, Google Sign-In)</li>
+      <li>No content delivery networks that receive user data</li>
+      <li>No AI/ML APIs or cloud processing services</li>
+    </ul>
+    <p>
+      The only Apple system frameworks used are:
+      <strong>AVFoundation</strong> (on-device text-to-speech),
+      <strong>StoreKit</strong> (App Store payment processing by Apple),
+      <strong>UserNotifications</strong> (optional local push notifications), and
+      <strong>SwiftUI/UIKit</strong> (standard UI framework).
+      None of these frameworks send data to us or to third parties.
+    </p>
+  </section>
+
+  <!-- ─── 11. Changes ─── -->
+  <section id="changes">
+    <h2>11. Changes to This Privacy Policy</h2>
+    <p>
+      We may update this Policy from time to time. When we do, we will update the
+      "Last Updated" date at the top of this page and, where required by law, seek renewed
+      parental consent within the App.
+    </p>
+    <p>
+      Material changes — such as introducing new data collection practices — will be
+      communicated via an in-app notice shown to parents/guardians on the next launch
+      and will require affirmative re-consent before the child can continue using the App.
+    </p>
+    <p>
+      We encourage parents to review this Policy periodically. Continued use of the App
+      after any changes constitutes acceptance of the updated Policy.
+    </p>
+  </section>
+
+  <!-- ─── 12. Governing Law ─── -->
+  <section id="governing-law">
+    <h2>12. Governing Law &amp; Jurisdiction</h2>
+    <p>
+      This Policy is governed by and construed in accordance with applicable law.
+      For users in the United States, COPPA and applicable state law govern.
+      For users in the European Economic Area, GDPR governs.
+      For users in California, CCPA/CPRA applies in addition to federal law.
+    </p>
+    <p>
+      If any provision of this Policy is found to be invalid or unenforceable, the remaining
+      provisions will continue in full force and effect.
+    </p>
+  </section>
+
+  <!-- ─── 13. Contact ─── -->
+  <section id="contact">
+    <h2>13. Contact Us</h2>
+    <p>
+      If you have questions about this Privacy Policy, wish to exercise your privacy rights,
+      or need to submit a request regarding your child's data, please contact us:
+    </p>
+    <div class="contact-card">
+      <h3>Privacy Inquiries — KidSpark Academy</h3>
+      <p>
+        <strong>Email:</strong> <a href="mailto:privacy@kidspark.academy">privacy@kidspark.academy</a><br />
+        <strong>Subject line:</strong> KidSpark Academy – Privacy Request<br /><br />
+        We aim to respond to all privacy inquiries within <strong>30 days</strong> of receipt.
+        For GDPR-related requests, we respond within the 30-day statutory period.
+      </p>
+      <p style="margin-top:14px; color: #6b7280; font-size:14px;">
+        <em>Note: Because the App stores all data locally on your device and we have no
+        access to it, most requests (deletion, access, correction) can be fulfilled
+        instantly through the in-app Parent Dashboard without contacting us.</em>
+      </p>
+    </div>
+  </section>
+
+  <!-- ─── 14. Parents' Checklist ─── -->
+  <section id="checklist">
+    <h2>14. Parents' Quick Reference</h2>
+    <table>
+      <thead>
+        <tr><th>I want to…</th><th>How</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>See what data is stored for my child</td><td>Parent Dashboard → Overview</td></tr>
+        <tr><td>Edit my child's name or age</td><td>Parent Dashboard → Settings → Profiles</td></tr>
+        <tr><td>Delete all data for my child</td><td>Parent Dashboard → Settings → "Delete child's data"</td></tr>
+        <tr><td>Turn off notifications</td><td>Parent Dashboard → Settings → Notifications</td></tr>
+        <tr><td>Set a daily screen time limit</td><td>Parent Dashboard → Settings → Daily Screen Time Limit</td></tr>
+        <tr><td>Cancel a subscription</td><td>iOS Settings → Apple ID → Subscriptions</td></tr>
+        <tr><td>Contact us with a privacy question</td><td><a href="mailto:privacy@kidspark.academy">privacy@kidspark.academy</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+</main>
+
+<!-- ═══════════════════════════════════════════════════════ FOOTER -->
+<footer>
+  <p>
+    <strong style="color:#fff;">KidSpark Academy</strong> &nbsp;·&nbsp;
+    Privacy Policy v1.0 &nbsp;·&nbsp;
+    Effective January 1, 2025
+  </p>
+  <p style="margin-top:8px;">
+    Built with ❤️ for curious kids everywhere.
+    <a href="mailto:privacy@kidspark.academy">privacy@kidspark.academy</a>
+  </p>
+</footer>
+
+</body>
+</html>

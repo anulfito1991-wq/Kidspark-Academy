@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="KidSpark Academy — An offline, ad-free educational app for children ages 4–13. English & Math curriculum. No data collected. COPPA compliant." />
+  <title>KidSpark Academy — Learn. Play. Grow.</title>
+  <style>
+    :root {
+      --brand:  #7c3aed;
+      --brand2: #f59e0b;
+      --green:  #10b981;
+      --bg:     #f8f7ff;
+      --text:   #1e1b4b;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #7c3aed 0%, #4f46e5 55%, #0ea5e9 100%);
+      color: #fff;
+      text-align: center;
+      padding: 80px 24px 72px;
+    }
+    .hero .star { font-size: 72px; margin-bottom: 16px; display: block; }
+    .hero h1   { font-size: clamp(32px, 6vw, 52px); font-weight: 900; margin-bottom: 14px; }
+    .hero p    { font-size: 18px; opacity: .88; max-width: 540px; margin: 0 auto 32px; }
+    .hero .badges { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+    .hero .badge {
+      background: rgba(255,255,255,.18);
+      border: 1px solid rgba(255,255,255,.35);
+      border-radius: 999px;
+      padding: 7px 18px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    /* Trust bar */
+    .trust-bar {
+      background: #fff;
+      border-bottom: 1px solid #e5e7eb;
+      padding: 18px 24px;
+      display: flex;
+      gap: 28px;
+      justify-content: center;
+      flex-wrap: wrap;
+      font-size: 14px;
+      font-weight: 600;
+      color: #374151;
+    }
+    .trust-bar span::before { margin-right: 6px; }
+
+    /* Features */
+    .features {
+      max-width: 960px;
+      margin: 56px auto;
+      padding: 0 24px;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 20px;
+    }
+    .feature-card {
+      background: #fff;
+      border: 1.5px solid #e5e7eb;
+      border-radius: 16px;
+      padding: 28px 24px;
+    }
+    .feature-card .icon { font-size: 36px; margin-bottom: 14px; }
+    .feature-card h3 { font-size: 17px; font-weight: 700; margin-bottom: 8px; }
+    .feature-card p  { font-size: 14px; color: #6b7280; }
+
+    /* Privacy section */
+    .privacy-section {
+      background: linear-gradient(135deg, #ecfdf5 0%, #d1fae5 100%);
+      border-top: 2px solid #10b981;
+      padding: 56px 24px;
+      text-align: center;
+    }
+    .privacy-section h2 { font-size: 28px; font-weight: 800; color: #065f46; margin-bottom: 12px; }
+    .privacy-section p  { color: #047857; max-width: 560px; margin: 0 auto 28px; font-size: 16px; }
+    .privacy-link {
+      display: inline-block;
+      background: #065f46;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 999px;
+      padding: 12px 32px;
+      font-size: 15px;
+      font-weight: 700;
+    }
+    .privacy-link:hover { background: #047857; }
+
+    /* Ages */
+    .ages {
+      max-width: 860px;
+      margin: 56px auto;
+      padding: 0 24px;
+    }
+    .ages h2 { font-size: 26px; font-weight: 800; margin-bottom: 24px; text-align: center; }
+    .age-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 16px;
+    }
+    .age-card {
+      background: #fff;
+      border-radius: 16px;
+      padding: 28px 24px;
+      border: 1.5px solid #e5e7eb;
+    }
+    .age-card h3 { font-size: 18px; font-weight: 800; margin-bottom: 6px; }
+    .age-card .range { font-size: 13px; font-weight: 600; margin-bottom: 12px; }
+    .age-card ul { padding-left: 18px; font-size: 14px; color: #4b5563; }
+    .age-card li { margin-bottom: 5px; }
+
+    /* Footer */
+    footer {
+      background: #1e1b4b;
+      color: rgba(255,255,255,.6);
+      text-align: center;
+      padding: 36px 24px;
+      font-size: 14px;
+    }
+    footer a { color: rgba(255,255,255,.85); }
+    footer .links { display: flex; gap: 24px; justify-content: center; margin-bottom: 16px; }
+  </style>
+</head>
+<body>
+
+<!-- Hero -->
+<section class="hero">
+  <span class="star">⭐</span>
+  <h1>KidSpark Academy</h1>
+  <p>A safe, offline educational app for curious kids ages 4–13. English and Math. No ads. No data collected. Ever.</p>
+  <div class="badges">
+    <span class="badge">📵 100% Offline</span>
+    <span class="badge">🔒 COPPA Compliant</span>
+    <span class="badge">📢 Zero Ads</span>
+    <span class="badge">📱 Ages 4–13</span>
+  </div>
+</section>
+
+<!-- Trust Bar -->
+<div class="trust-bar">
+  <span>✅ No Personal Data Collected</span>
+  <span>✅ No Internet Required</span>
+  <span>✅ No Advertising Networks</span>
+  <span>✅ No Third-Party SDKs</span>
+  <span>✅ GDPR · CCPA · COPPA</span>
+</div>
+
+<!-- Features -->
+<div class="features">
+  <div class="feature-card">
+    <div class="icon">📚</div>
+    <h3>English Curriculum</h3>
+    <p>Phonics, reading comprehension, vocabulary, creative writing, and grammar — structured to the child's age tier.</p>
+  </div>
+  <div class="feature-card">
+    <div class="icon">🧮</div>
+    <h3>Math Curriculum</h3>
+    <p>Counting, addition, multiplication, fractions, geometry, statistics, and pre-algebra across 10 progression levels.</p>
+  </div>
+  <div class="feature-card">
+    <div class="icon">⭐</div>
+    <h3>Pip the Mascot</h3>
+    <p>Our friendly star character reacts to every answer — bouncing happily on correct answers and offering encouragement when things go wrong.</p>
+  </div>
+  <div class="feature-card">
+    <div class="icon">🎯</div>
+    <h3>Daily Challenges</h3>
+    <p>A new lesson every day, seeded from the calendar date — so every child in every household gets the same challenge.</p>
+  </div>
+  <div class="feature-card">
+    <div class="icon">🏆</div>
+    <h3>XP, Badges &amp; Streaks</h3>
+    <p>10 levels from Spark Seed to KidSpark Legend. 16 unique badges. Daily streak tracking with habit-building encouragement.</p>
+  </div>
+  <div class="feature-card">
+    <div class="icon">👪</div>
+    <h3>Parent Dashboard</h3>
+    <p>Full progress reports, session history, subject breakdowns, daily screen-time limits — all fully private and on-device.</p>
+  </div>
+  <div class="feature-card">
+    <div class="icon">🔊</div>
+    <h3>Audio Narration</h3>
+    <p>Questions are read aloud for younger learners using Apple's on-device text-to-speech. No microphone, no recording.</p>
+  </div>
+  <div class="feature-card">
+    <div class="icon">🧩</div>
+    <h3>Multiple Question Types</h3>
+    <p>Multiple choice, true/false, fill-in-the-blank, drag-to-sort, and tap-to-match — variety that keeps learning engaging.</p>
+  </div>
+  <div class="feature-card">
+    <div class="icon">📊</div>
+    <h3>Placement Diagnostic</h3>
+    <p>A short warm-up quiz during onboarding places the child at the right starting level — no more starting from scratch.</p>
+  </div>
+</div>
+
+<!-- Age Tiers -->
+<div class="ages">
+  <h2>Built for Every Stage</h2>
+  <div class="age-cards">
+    <div class="age-card">
+      <h3>⚡ Spark Starters</h3>
+      <div class="range" style="color:#ef4444;">Ages 4–6</div>
+      <ul>
+        <li>Alphabet &amp; phonics</li>
+        <li>Counting &amp; basic addition</li>
+        <li>Shapes &amp; colours</li>
+        <li>Audio-guided navigation</li>
+        <li>Large, tap-friendly UI</li>
+      </ul>
+    </div>
+    <div class="age-card">
+      <h3>💜 Junior Learners</h3>
+      <div class="range" style="color:#7c3aed;">Ages 7–9</div>
+      <ul>
+        <li>Reading comprehension</li>
+        <li>Multiplication &amp; division</li>
+        <li>Vocabulary &amp; grammar</li>
+        <li>Fractions &amp; measurement</li>
+        <li>Creative writing</li>
+      </ul>
+    </div>
+    <div class="age-card">
+      <h3>🏆 Academy Scholars</h3>
+      <div class="range" style="color:#1d4ed8;">Ages 10–13</div>
+      <ul>
+        <li>Essay writing skills</li>
+        <li>Pre-algebra &amp; statistics</li>
+        <li>Vocabulary mastery</li>
+        <li>Data &amp; logic</li>
+        <li>Advanced comprehension</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- Privacy CTA -->
+<div class="privacy-section">
+  <h2>🔒 Your Child's Privacy is Non-Negotiable</h2>
+  <p>
+    KidSpark Academy collects zero personal data, makes zero network requests, and contains
+    zero advertising. Everything stays on your device.
+    Read our complete privacy policy below.
+  </p>
+  <a href="privacy-policy.html" class="privacy-link">Read the Full Privacy Policy →</a>
+</div>
+
+<!-- Footer -->
+<footer>
+  <div class="links">
+    <a href="privacy-policy.html">Privacy Policy</a>
+    <a href="mailto:privacy@kidspark.academy">Contact</a>
+    <a href="mailto:support@kidspark.academy">Support</a>
+  </div>
+  <p>
+    © 2025 KidSpark Academy &nbsp;·&nbsp; Built with ❤️ for curious kids everywhere<br />
+    <span style="font-size:12px; margin-top:6px; display:block;">
+      Available on the Apple App Store · iOS 17+ · iPhone &amp; iPad
+    </span>
+  </p>
+</footer>
+
+</body>
+</html>
