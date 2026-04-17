@@ -25,7 +25,10 @@ struct EnglishModuleView: View {
                             color: .brandEnglish,
                             onFullLesson: {
                                 guard appState.canStartLesson() else {
-                                    appState.showPaywall = true
+                                    // Kids Category: parental gate before paywall.
+                                    appState.requestParentalGate {
+                                        appState.showPaywall = true
+                                    }
                                     return
                                 }
                                 let tier = appState.activeChildProfile?.ageTier ?? .juniorLearners
@@ -33,7 +36,10 @@ struct EnglishModuleView: View {
                             },
                             onMicroLesson: {
                                 guard appState.canStartLesson() else {
-                                    appState.showPaywall = true
+                                    // Kids Category: parental gate before paywall.
+                                    appState.requestParentalGate {
+                                        appState.showPaywall = true
+                                    }
                                     return
                                 }
                                 let tier = appState.activeChildProfile?.ageTier ?? .juniorLearners

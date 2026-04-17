@@ -207,7 +207,12 @@ private struct SettingsTab: View {
                                 .foregroundStyle(.brandPrimary)
                         }
                     } else {
-                        Button { appState.showPaywall = true } label: {
+                        Button {
+                            // Kids Category: parental gate before any paywall.
+                            appState.requestParentalGate {
+                                appState.showPaywall = true
+                            }
+                        } label: {
                             Label("Upgrade to add more profiles", systemImage: "lock.fill")
                                 .font(.subheadline)
                                 .foregroundStyle(.secondary)
@@ -438,7 +443,10 @@ private struct SubscriptionCard: View {
 
             if !appState.subscriptionTier.isPremium {
                 KidButton(title: "Upgrade — 7 Days Free", color: .brandPrimary) {
-                    appState.showPaywall = true
+                    // Kids Category: parental gate before any paywall.
+                    appState.requestParentalGate {
+                        appState.showPaywall = true
+                    }
                 }
             } else {
                 HStack(spacing: 6) {

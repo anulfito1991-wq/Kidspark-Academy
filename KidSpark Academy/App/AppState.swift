@@ -55,7 +55,10 @@ final class AppState {
 
     func addProfile(_ profile: ChildProfile) {
         guard allProfiles.count < subscriptionTier.maxChildProfiles else {
-            showPaywall = true
+            // Apple Kids Category: IAP must be gated behind parental challenge.
+            requestParentalGate { [weak self] in
+                self?.showPaywall = true
+            }
             return
         }
         allProfiles.append(profile)
